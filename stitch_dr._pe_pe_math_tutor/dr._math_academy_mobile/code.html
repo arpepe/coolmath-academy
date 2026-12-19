@@ -1,0 +1,481 @@
+<!DOCTYPE html><html lang="th" class="scroll-smooth"><head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Dr.พี่เป้ Math Academy (Mobile)</title>
+  <script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+  <script id="tailwind-config">/** @type {import('tailwindcss').Config} */
+globalThis.tailwind = globalThis.tailwind || {};
+globalThis.tailwind.config = {
+  darkMode: 'class',
+  theme: {
+    extend: {
+      colors: {
+        'primary': '#004AC6',
+        'on-primary': '#FFFFFF',
+        'primary-container': '#2563EB',
+        'on-primary-container': '#EEEFFF',
+        'secondary': '#006591',
+        'on-secondary': '#FFFFFF',
+        'secondary-container': '#39B8FD',
+        'on-secondary-container': '#004666',
+        'tertiary': '#8E3C00',
+        'on-tertiary': '#FFFFFF',
+        'tertiary-container': '#B54E00',
+        'on-tertiary-container': '#FFECE5',
+        'accent': '#F97316',
+        'on-accent': '#1C0A00',
+        'line-brand': '#05963F',
+        'on-line-brand': '#1A1A1A',
+        'error': '#BA1A1A',
+        'on-error': '#FFFFFF',
+        'error-container': '#FFDAD6',
+        'on-error-container': '#93000A',
+        'background': '#F8F9FF',
+        'on-background': '#0B1C30',
+        'surface': '#F8F9FF',
+        'surface-dim': '#CBDBF5',
+        'surface-bright': '#F8F9FF',
+        'surface-container-lowest': '#FFFFFF',
+        'surface-container-low': '#EFF4FF',
+        'surface-container': '#E5EEFF',
+        'surface-container-high': '#DCE9FF',
+        'surface-container-highest': '#D3E4FE',
+        'on-surface': '#0B1C30',
+        'surface-variant': '#DFE1F4',
+        'on-surface-variant': '#434655',
+        'outline': '#737686',
+        'outline-variant': '#C3C6D7',
+        'inverse-surface': '#213145',
+        'inverse-on-surface': '#EAF1FF',
+        'inverse-primary': '#B4C5FF',
+      },
+      borderRadius: {
+        'sm': '8px',
+        'DEFAULT': '12px',
+        'md': '12px',
+        'lg': '16px',
+        'xl': '24px',
+        'full': '9999px',
+      },
+      spacing: {
+        'gutter-xs': '4px',
+        'gutter-sm': '8px',
+        'gutter-md': '16px',
+        'gutter-lg': '24px',
+        'gutter-xl': '32px',
+        'section': '64px',
+        'page-margin': '24px',
+      },
+      fontFamily: {
+        'display': ['"Prompt"', 'sans-serif'],
+        'headline': ['"Prompt"', 'sans-serif'],
+        'title': ['"Prompt"', 'sans-serif'],
+        'body': ['"Sarabun"', 'sans-serif'],
+        'label': ['"Prompt"', 'sans-serif'],
+        'mono': ['"JetBrains Mono"', 'monospace'],
+      },
+      fontSize: {
+        'display-lg': ['48px', { lineHeight: '58px', letterSpacing: '-0.5px', fontWeight: '700' }],
+        'display-lg-mobile': ['32px', { lineHeight: '40px', letterSpacing: '-0.25px', fontWeight: '700' }],
+        'display-md': ['40px', { lineHeight: '48px', letterSpacing: '-0.25px', fontWeight: '700' }],
+        'display-md-mobile': ['28px', { lineHeight: '36px', letterSpacing: '-0.25px', fontWeight: '700' }],
+        'headline-lg': ['32px', { lineHeight: '42px', letterSpacing: '-0.2px', fontWeight: '600' }],
+        'headline-lg-mobile': ['24px', { lineHeight: '32px', letterSpacing: '0px', fontWeight: '600' }],
+        'headline-md': ['24px', { lineHeight: '34px', letterSpacing: '0px', fontWeight: '600' }],
+        'headline-md-mobile': ['20px', { lineHeight: '28px', letterSpacing: '0px', fontWeight: '600' }],
+        'headline-sm': ['20px', { lineHeight: '28px', letterSpacing: '0px', fontWeight: '600' }],
+        'title-lg': ['18px', { lineHeight: '26px', letterSpacing: '0px', fontWeight: '600' }],
+        'title-md': ['16px', { lineHeight: '24px', letterSpacing: '0px', fontWeight: '600' }],
+        'body-lg': ['18px', { lineHeight: '28px', letterSpacing: '0px', fontWeight: '400' }],
+        'body-md': ['16px', { lineHeight: '26px', letterSpacing: '0px', fontWeight: '400' }],
+        'body-sm': ['14px', { lineHeight: '22px', letterSpacing: '0px', fontWeight: '400' }],
+        'label-lg': ['15px', { lineHeight: '20px', letterSpacing: '0.1px', fontWeight: '600' }],
+        'label-md': ['13px', { lineHeight: '18px', letterSpacing: '0.1px', fontWeight: '500' }],
+        'label-sm': ['12px', { lineHeight: '16px', letterSpacing: '0.2px', fontWeight: '500' }],
+        'mono-md': ['16px', { lineHeight: '24px', letterSpacing: '0px', fontWeight: '600' }],
+        'mono-sm': ['13px', { lineHeight: '18px', letterSpacing: '0px', fontWeight: '500' }],
+      },
+      transitionDuration: {
+        'state-change': '120ms',
+        'surface-enter': '240ms',
+        'surface-exit': '160ms',
+      },
+      transitionDelay: {
+        'state-change': '0ms',
+        'surface-enter': '0ms',
+        'surface-exit': '0ms',
+      },
+      transitionTimingFunction: {
+        'state-change': 'ease-out',
+        'surface-enter': 'cubic-bezier(0.2, 0, 0, 1)',
+        'surface-exit': 'cubic-bezier(0.3, 0, 1, 1)',
+      },
+    },
+  },
+};
+if (typeof module !== 'undefined') module.exports = globalThis.tailwind.config;
+</script>
+  <link href="https://fonts.googleapis.com/css2?family=Prompt:wght@500;600;700&amp;display=swap" rel="stylesheet">
+  <link href="https://fonts.googleapis.com/css2?family=Sarabun:wght@400;500;600&amp;display=swap" rel="stylesheet">
+  <link href="https://fonts.googleapis.com/css2?family=JetBrains+Mono:wght@500;600&amp;display=swap" rel="stylesheet">
+  <link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=block" rel="stylesheet">
+  <style>
+    .material-symbols-outlined, .material-symbols-rounded, .material-symbols-sharp, .material-icons {
+      display: inline-block;
+      width: 1em;
+      height: 1em;
+      line-height: 1 !important;
+      box-sizing: content-box;
+      overflow: hidden;
+      white-space: nowrap;
+      direction: ltr;
+      vertical-align: middle;
+    }
+    [hidden] { display: none !important; }
+  </style>
+</head>
+<body class="bg-surface text-on-surface font-body antialiased">
+  <div class="min-h-[884px] flex flex-col" data-stitch-vh="min-h-[884px]===min-h-screen">
+
+    <!-- Mobile Sticky Header -->
+    <header class="sticky top-0 z-40 bg-surface-container-lowest border-b border-outline-variant/60">
+      <div class="px-gutter-md py-3 flex items-center justify-between gap-2">
+        <a href="#top" class="flex items-center gap-2">
+          <div class="w-9 h-9 rounded-md bg-primary-container text-on-primary flex items-center justify-center shrink-0">
+            <span class="material-symbols-outlined text-lg" aria-hidden="true">functions</span>
+          </div>
+          <div class="flex flex-col">
+            <span class="font-headline text-title-md text-on-surface" data-design-text-token="title-md">Dr.พี่เป้ Math</span>
+            <span class="font-label text-label-sm text-primary" data-design-text-token="label-sm">Computer Engineering</span>
+          </div>
+        </a>
+
+        <div class="flex items-center gap-2">
+          <a href="#contact" data-component-id="button-primary" data-component-type="button" data-component-variant="primary" class="inline-flex items-center justify-center bg-primary-container text-on-primary px-3 py-2 rounded-md font-label text-label-sm shadow-sm">
+            <span data-design-text-token="label-sm">ทดลองเรียนฟรี</span>
+          </a>
+          <button id="mobile-menu-btn" data-component-id="button-icon" data-component-type="button" data-component-variant="icon" type="button" aria-label="เปิดเมนูนำทาง" aria-expanded="false" class="inline-flex items-center justify-center w-10 h-10 rounded-md bg-surface-container-low text-on-surface">
+            <span class="material-symbols-outlined text-xl" aria-hidden="true">menu</span>
+          </button>
+        </div>
+      </div>
+
+      <!-- Collapsible Mobile Menu -->
+      <nav id="mobile-menu" hidden aria-label="เมนูมือถือ" class="px-gutter-md pb-4 pt-2 border-t border-outline-variant/40 bg-surface-container-lowest flex flex-col gap-2">
+        <a href="#why-us" class="py-2 font-label text-label-lg text-on-surface" data-design-text-token="label-lg">ทำไมต้อง Dr.พี่เป้</a>
+        <a href="#courses" class="py-2 font-label text-label-lg text-on-surface" data-design-text-token="label-lg">คอร์สเรียน ป.4–ม.6</a>
+        <a href="#formats" class="py-2 font-label text-label-lg text-on-surface" data-design-text-token="label-lg">รูปแบบการเรียน 4 แบบ</a>
+        <a href="#pricing" class="py-2 font-label text-label-lg text-on-surface" data-design-text-token="label-lg">อัตราค่าเรียน</a>
+        <a href="#contact" class="py-2 font-label text-label-lg text-primary" data-design-text-token="label-lg">ติดต่อ / สมัครเรียน</a>
+      </nav>
+    </header>
+
+    <main id="top" class="flex-1 flex flex-col gap-10 pb-12">
+
+      <!-- Mobile Hero -->
+      <section class="bg-surface-container-low border-b border-outline-variant/50 px-gutter-md pt-6 pb-8 flex flex-col items-center text-center gap-4">
+        <span class="inline-flex items-center gap-1.5 px-3 py-1 rounded-full bg-surface-container-lowest border border-outline-variant/70 font-label text-label-sm text-primary" data-design-text-token="label-sm">
+          <span class="material-symbols-outlined text-sm" aria-hidden="true">school</span>
+          ป.4–ป.6 • ม.1–ม.3 • ม.4–ม.6
+        </span>
+
+        <h1 data-component-id="typography-display" data-component-type="typography" data-component-variant="display" data-design-text-token="display-lg-mobile" class="font-display text-display-lg-mobile text-on-surface text-balance">เรียนคณิตศาสตร์ให้เข้าใจอย่างเป็นระบบกับ Dr.พี่เป้</h1>
+
+        <p data-component-id="typography-body" data-component-type="typography" data-component-variant="body" data-design-text-token="body-md" class="font-body text-body-md text-on-surface-variant text-pretty">ถอดรหัสโจทย์ยากด้วยวิธีคิดแบบ Computer Engineering สอนสด Online และ On-site ไม่เน้นท่องจำสูตร</p>
+
+        <div class="w-full flex flex-col gap-2.5 pt-1">
+          <a href="#contact" data-component-id="button-primary" data-component-type="button" data-component-variant="primary" class="w-full inline-flex items-center justify-center gap-2 bg-primary-container text-on-primary px-5 py-3 rounded-md font-label text-label-lg shadow-sm">
+            <span data-design-text-token="label-lg">จองทดลองเรียนฟรี</span>
+          </a>
+          <a href="#contact" data-component-id="button-with-icon" data-component-type="button" data-component-variant="with-icon" class="w-full inline-flex items-center justify-center gap-2 bg-line-brand text-on-line-brand px-5 py-3 rounded-md font-label text-label-lg shadow-sm">
+            <span class="material-symbols-outlined text-xl" aria-hidden="true">chat_bubble</span>
+            <span data-design-text-token="label-lg">ทัก LINE สมัครเรียน</span>
+          </a>
+          <a href="#pricing" data-component-id="button-secondary" data-component-type="button" data-component-variant="secondary" class="w-full inline-flex items-center justify-center gap-2 bg-surface-container-lowest text-primary border border-outline-variant px-5 py-3 rounded-md font-label text-label-lg">
+            <span data-design-text-token="label-lg">ดูคอร์สและราคา</span>
+          </a>
+        </div>
+
+        <div class="w-full bg-surface-container-lowest border border-outline-variant/60 rounded-xl p-3 shadow-sm flex flex-col gap-3 mt-2">
+          <img src="images/image_1.png" alt="โต๊ะเรียนคณิตศาสตร์ยุคใหม่พร้อมแท็บเล็ตแสดงกราฟ" class="w-full h-44 object-cover rounded-lg">
+          <div class="grid grid-cols-3 gap-2 pt-1">
+            <div class="flex flex-col items-center">
+              <span class="font-mono text-title-lg text-primary tabular-nums" data-design-text-token="title-lg">96%</span>
+              <span class="font-body text-body-sm text-on-surface-variant" data-design-text-token="body-sm">เกรดเพิ่ม</span>
+            </div>
+            <div class="flex flex-col items-center border-x border-outline-variant/50">
+              <span class="font-mono text-title-lg text-primary tabular-nums" data-design-text-token="title-lg">10+ ปี</span>
+              <span class="font-body text-body-sm text-on-surface-variant" data-design-text-token="body-sm">ประสบการณ์</span>
+            </div>
+            <div class="flex flex-col items-center">
+              <span class="font-mono text-title-lg text-primary tabular-nums" data-design-text-token="title-lg">4 แบบ</span>
+              <span class="font-body text-body-sm text-on-surface-variant" data-design-text-token="body-sm">เลือกเรียนได้</span>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <!-- Tutor Profile & Why Us -->
+      <section id="why-us" class="px-gutter-md flex flex-col gap-4">
+        <h2 class="font-headline text-headline-lg-mobile text-on-surface" data-design-text-token="headline-lg-mobile">ทำไมต้องเรียนกับ Dr.พี่เป้</h2>
+
+        <article data-component-id="card-elevated" data-component-type="card" data-component-variant="elevated" class="bg-surface-container-lowest border border-outline-variant/60 rounded-xl p-5 shadow-sm flex flex-col gap-4">
+          <div class="flex items-center gap-3">
+            <img src="images/image_2.png" alt="Dr.พี่เป้ ติวเตอร์คณิตศาสตร์ Computer Engineering" class="w-16 h-16 rounded-xl object-cover object-top border border-outline-variant/50 shrink-0">
+            <div class="flex flex-col gap-0.5">
+              <h3 class="font-headline text-headline-md-mobile text-on-surface" data-design-text-token="headline-md-mobile">Dr.พี่เป้</h3>
+              <p class="font-body text-body-sm text-primary" data-design-text-token="body-sm">Ph.D. / Computer Engineering</p>
+            </div>
+          </div>
+          <p class="font-body text-body-md text-on-surface-variant" data-design-text-token="body-md">
+            สอนสดเองทุกคาบ ปูพื้นฐานตรรกะแบบ Algorithm ช่วยให้น้องๆ วิเคราะห์โจทย์เป็นขั้นตอน ไม่ใช่แค่จำสูตร
+          </p>
+        </article>
+
+        <div class="grid grid-cols-1 gap-3">
+          <article class="bg-surface-container-low border border-outline-variant/60 rounded-xl p-4 flex items-start gap-3">
+            <span class="material-symbols-outlined text-primary text-2xl shrink-0" aria-hidden="true">account_tree</span>
+            <div class="flex flex-col gap-1">
+              <h3 class="font-headline text-title-md text-on-surface" data-design-text-token="title-md">คิดเป็นระบบแบบวิศวกรรม</h3>
+              <p class="font-body text-body-sm text-on-surface-variant" data-design-text-token="body-sm">จับจุดโจทย์ได้ไว แยกแยะเงื่อนไขและสูตรที่ใช้ได้อย่างแม่นยำ</p>
+            </div>
+          </article>
+
+          <article class="bg-surface-container-low border border-outline-variant/60 rounded-xl p-4 flex items-start gap-3">
+            <span class="material-symbols-outlined text-primary text-2xl shrink-0" aria-hidden="true">monitoring</span>
+            <div class="flex flex-col gap-1">
+              <h3 class="font-headline text-title-md text-on-surface" data-design-text-token="title-md">รายงานผลผู้ปกครองทุกสัปดาห์</h3>
+              <p class="font-body text-body-sm text-on-surface-variant" data-design-text-token="body-sm">ประเมินพื้นฐานฟรี 1 ชม. ก่อนเริ่มเรียน พร้อมตรวจการบ้านละเอียด</p>
+            </div>
+          </article>
+        </div>
+      </section>
+
+      <!-- Courses by Level (Tabs) -->
+      <section id="courses" class="px-gutter-md flex flex-col gap-4">
+        <h2 class="font-headline text-headline-lg-mobile text-on-surface" data-design-text-token="headline-lg-mobile">หลักสูตรที่เปิดสอน</h2>
+
+        <div data-component-id="tabs-horizontal" data-component-type="tabs" data-component-variant="horizontal" class="flex flex-col gap-4">
+          <div role="tablist" aria-label="ระดับชั้นเรียน" class="grid grid-cols-3 gap-1.5 bg-surface-container-low p-1 rounded-lg border border-outline-variant/60">
+            <button role="tab" id="m-tab-primary" aria-selected="true" aria-controls="m-panel-primary" tabindex="0" class="m-course-tab py-2 px-2 rounded-md bg-primary-container text-on-primary font-label text-label-sm shadow-sm text-center">
+              <span data-design-text-token="label-sm">ประถมฯ</span>
+            </button>
+            <button role="tab" id="m-tab-junior" aria-selected="false" aria-controls="m-panel-junior" tabindex="-1" class="m-course-tab py-2 px-2 rounded-md text-on-surface-variant font-label text-label-sm text-center">
+              <span data-design-text-token="label-sm">ม.ต้น</span>
+            </button>
+            <button role="tab" id="m-tab-senior" aria-selected="false" aria-controls="m-panel-senior" tabindex="-1" class="m-course-tab py-2 px-2 rounded-md text-on-surface-variant font-label text-label-sm text-center">
+              <span data-design-text-token="label-sm">ม.ปลาย</span>
+            </button>
+          </div>
+
+          <div role="tabpanel" id="m-panel-primary" aria-labelledby="m-tab-primary" class="m-course-panel flex flex-col gap-3">
+            <article class="bg-surface-container-lowest border border-outline-variant/60 rounded-xl p-5 shadow-sm flex flex-col gap-2">
+              <span class="font-label text-label-sm text-primary" data-design-text-token="label-sm">ป.4–ป.6</span>
+              <h3 class="font-headline text-title-md text-on-surface" data-design-text-token="title-md">ปูพื้นฐาน &amp; สอบเข้า ม.1 Gifted / สาธิต</h3>
+              <p class="font-body text-body-sm text-on-surface-variant" data-design-text-token="body-sm">เศษส่วน ทศนิยม ร้อยละ เรขาคณิต โจทย์ปัญหา และติวสอบแข่งขัน สสวท.</p>
+            </article>
+          </div>
+
+          <div role="tabpanel" id="m-panel-junior" aria-labelledby="m-tab-junior" hidden class="m-course-panel flex flex-col gap-3">
+            <article class="bg-surface-container-lowest border border-outline-variant/60 rounded-xl p-5 shadow-sm flex flex-col gap-2">
+              <span class="font-label text-label-sm text-primary" data-design-text-token="label-sm">ม.1–ม.3</span>
+              <h3 class="font-headline text-title-md text-on-surface" data-design-text-token="title-md">เพิ่มเกรด &amp; สอบเข้า ม.4 เตรียมอุดมฯ / MWIT</h3>
+              <p class="font-body text-body-sm text-on-surface-variant" data-design-text-token="body-sm">พหุนาม สมการ กราฟ เรขาคณิตวิเคราะห์ และตะลุยข้อสอบคัดเลือกสายวิทย์-คณิต</p>
+            </article>
+          </div>
+
+          <div role="tabpanel" id="m-panel-senior" aria-labelledby="m-tab-senior" hidden class="m-course-panel flex flex-col gap-3">
+            <article class="bg-surface-container-lowest border border-outline-variant/60 rounded-xl p-5 shadow-sm flex flex-col gap-2">
+              <span class="font-label text-label-sm text-primary" data-design-text-token="label-sm">ม.4–ม.6</span>
+              <h3 class="font-headline text-title-md text-on-surface" data-design-text-token="title-md">A-Level คณิต 1 &amp; 2 / TGAT2 / TPAT3</h3>
+              <p class="font-body text-body-sm text-on-surface-variant" data-design-text-token="body-sm">แคลคูลัส ฟังก์ชัน ตรีโกณมิติ เวกเตอร์ และความถนัดทางวิศวกรรมศาสตร์</p>
+            </article>
+          </div>
+        </div>
+      </section>
+
+      <!-- Learning Formats -->
+      <section id="formats" class="bg-surface-container-low border-y border-outline-variant/50 px-gutter-md py-8 flex flex-col gap-4">
+        <h2 class="font-headline text-headline-lg-mobile text-on-surface" data-design-text-token="headline-lg-mobile">รูปแบบการเรียน 4 แบบ</h2>
+        <div class="grid grid-cols-1 gap-3">
+          <article class="bg-surface-container-lowest border border-outline-variant/60 rounded-xl p-4 flex items-start gap-3">
+            <span class="material-symbols-outlined text-primary text-2xl shrink-0" aria-hidden="true">video_camera_front</span>
+            <div class="flex flex-col gap-0.5">
+              <h3 class="font-headline text-title-md text-on-surface" data-design-text-token="title-md">Online สดผ่าน Zoom / Meet</h3>
+              <p class="font-body text-body-sm text-on-surface-variant" data-design-text-token="body-sm">ถาม-ตอบเรียลไทม์ พร้อมไฟล์สรุปสูตรหลังจบคาบ</p>
+            </div>
+          </article>
+          <article class="bg-surface-container-lowest border border-outline-variant/60 rounded-xl p-4 flex items-start gap-3">
+            <span class="material-symbols-outlined text-primary text-2xl shrink-0" aria-hidden="true">sync_alt</span>
+            <div class="flex flex-col gap-0.5">
+              <h3 class="font-headline text-title-md text-on-surface" data-design-text-token="title-md">Online สด + On-site (Hybrid)</h3>
+              <p class="font-body text-body-sm text-on-surface-variant" data-design-text-token="body-sm">สลับวันเรียนสดออนไลน์หรือนัดเจอได้อย่างยืดหยุ่น</p>
+            </div>
+          </article>
+          <article class="bg-surface-container-lowest border border-outline-variant/60 rounded-xl p-4 flex items-start gap-3">
+            <span class="material-symbols-outlined text-primary text-2xl shrink-0" aria-hidden="true">play_circle</span>
+            <div class="flex flex-col gap-0.5">
+              <h3 class="font-headline text-title-md text-on-surface" data-design-text-token="title-md">คอร์สวิดีโอเรียนย้อนหลัง</h3>
+              <p class="font-body text-body-sm text-on-surface-variant" data-design-text-token="body-sm">ทบทวนซ้ำไม่จำกัดตลอดเทอม 24 ชั่วโมง</p>
+            </div>
+          </article>
+          <article class="bg-surface-container-lowest border border-outline-variant/60 rounded-xl p-4 flex items-start gap-3">
+            <span class="material-symbols-outlined text-primary text-2xl shrink-0" aria-hidden="true">person_pin_circle</span>
+            <div class="flex flex-col gap-0.5">
+              <h3 class="font-headline text-title-md text-on-surface" data-design-text-token="title-md">ตัวต่อตัวที่บ้าน / นัดเจอ</h3>
+              <p class="font-body text-body-sm text-on-surface-variant" data-design-text-token="body-sm">ปรับจังหวะการสอนและเนื้อหาเฉพาะบุคคล</p>
+            </div>
+          </article>
+        </div>
+      </section>
+
+      <!-- Tuition Rates -->
+      <section id="pricing" class="px-gutter-md flex flex-col gap-4">
+        <h2 class="font-headline text-headline-lg-mobile text-on-surface" data-design-text-token="headline-lg-mobile">อัตราค่าเรียน</h2>
+
+        <div class="flex flex-col gap-4">
+          <article class="bg-surface-container-lowest border-2 border-primary-container rounded-xl p-5 shadow-sm flex flex-col gap-3">
+            <div class="flex items-center justify-between gap-2">
+              <h3 class="font-headline text-title-lg text-on-surface" data-design-text-token="title-lg">กลุ่มเล็ก Online สด</h3>
+              <span class="px-2.5 py-0.5 rounded-full bg-surface-container text-primary font-label text-label-sm" data-design-text-token="label-sm">ยอดนิยม</span>
+            </div>
+            <div class="flex items-baseline gap-1.5">
+              <span class="font-mono text-headline-lg-mobile text-primary tabular-nums" data-design-text-token="headline-lg-mobile">฿350</span>
+              <span class="font-body text-body-sm text-on-surface-variant" data-design-text-token="body-sm">/ ชม. (3–6 คน)</span>
+            </div>
+            <a href="#contact" class="w-full inline-flex items-center justify-center bg-primary-container text-on-primary px-4 py-2.5 rounded-md font-label text-label-md">
+              <span data-design-text-token="label-md">จองทดลองเรียนฟรี</span>
+            </a>
+          </article>
+
+          <article class="bg-surface-container-lowest border border-outline-variant/70 rounded-xl p-5 shadow-sm flex flex-col gap-3">
+            <h3 class="font-headline text-title-lg text-on-surface" data-design-text-token="title-lg">คอร์สวิดีโอ On-demand</h3>
+            <div class="flex items-baseline gap-1.5">
+              <span class="font-mono text-headline-lg-mobile text-primary tabular-nums" data-design-text-token="headline-lg-mobile">฿1,900</span>
+              <span class="font-body text-body-sm text-on-surface-variant" data-design-text-token="body-sm">/ คอร์ส (ดูซ้ำ 180 วัน)</span>
+            </div>
+            <a href="#contact" class="w-full inline-flex items-center justify-center bg-surface-container-low text-primary border border-outline-variant px-4 py-2.5 rounded-md font-label text-label-md">
+              <span data-design-text-token="label-md">สมัครคอร์สวิดีโอ</span>
+            </a>
+          </article>
+
+          <article class="bg-surface-container-lowest border border-outline-variant/70 rounded-xl p-5 shadow-sm flex flex-col gap-3">
+            <h3 class="font-headline text-title-lg text-on-surface" data-design-text-token="title-lg">Private ตัวต่อตัว</h3>
+            <div class="flex items-baseline gap-1.5">
+              <span class="font-mono text-headline-lg-mobile text-primary tabular-nums" data-design-text-token="headline-lg-mobile">฿750</span>
+              <span class="font-body text-body-sm text-on-surface-variant" data-design-text-token="body-sm">/ ชม. (Online / On-site)</span>
+            </div>
+            <a href="#contact" class="w-full inline-flex items-center justify-center bg-surface-container-low text-primary border border-outline-variant px-4 py-2.5 rounded-md font-label text-label-md">
+              <span data-design-text-token="label-md">ปรึกษาตารางเรียน Private</span>
+            </a>
+          </article>
+        </div>
+      </section>
+
+      <!-- Contact & Callback Form -->
+      <section id="contact" class="px-gutter-md">
+        <div class="bg-surface-container-low border border-outline-variant/70 rounded-xl p-5 flex flex-col gap-5">
+          <div class="flex flex-col gap-1.5">
+            <h2 class="font-headline text-headline-lg-mobile text-on-surface" data-design-text-token="headline-lg-mobile">ติดต่อสมัครเรียน / ทดลองเรียน</h2>
+            <p class="font-body text-body-sm text-on-surface-variant" data-design-text-token="body-sm">
+              ทัก LINE @drpeepae.math หรือกรอกฟอร์มให้พี่เป้ติดต่อกลับ
+            </p>
+          </div>
+
+          <a href="#m-contact-form" data-component-id="button-with-icon" data-component-type="button" data-component-variant="with-icon" class="w-full inline-flex items-center justify-center gap-2 bg-line-brand text-on-line-brand px-5 py-3 rounded-md font-label text-label-lg shadow-sm">
+            <span class="material-symbols-outlined text-xl" aria-hidden="true">chat_bubble</span>
+            <span data-design-text-token="label-lg">ทัก LINE สมัครเรียน</span>
+          </a>
+
+          <form id="m-contact-form" class="bg-surface-container-lowest border border-outline-variant/60 rounded-xl p-4 flex flex-col gap-3">
+            <label class="flex flex-col gap-1">
+              <span class="font-label text-label-md text-on-surface" data-design-text-token="label-md">ชื่อผู้ปกครอง / ชื่อเล่นน้อง</span>
+              <input type="text" required placeholder="เช่น น้องต้นกล้า" class="w-full rounded-md border border-outline-variant bg-surface-container-lowest px-3.5 py-2 font-body text-body-md text-on-surface">
+            </label>
+            <label class="flex flex-col gap-1">
+              <span class="font-label text-label-md text-on-surface" data-design-text-token="label-md">เบอร์โทร หรือ LINE ID</span>
+              <input type="text" required placeholder="08X-XXX-XXXX" class="w-full rounded-md border border-outline-variant bg-surface-container-lowest px-3.5 py-2 font-body text-body-md text-on-surface">
+            </label>
+            <label class="flex flex-col gap-1">
+              <span class="font-label text-label-md text-on-surface" data-design-text-token="label-md">ระดับชั้นและรูปแบบที่สนใจ</span>
+              <select class="w-full rounded-md border border-outline-variant bg-surface-container-lowest px-3.5 py-2 font-body text-body-md text-on-surface">
+                <option>ประถมฯ — Online สด / On-site</option>
+                <option>ม.ต้น — Online สด / On-site</option>
+                <option>ม.ปลาย — Online สด / On-site</option>
+                <option>คอร์สวิดีโอเรียนย้อนหลัง</option>
+              </select>
+            </label>
+            <button type="submit" class="mt-1 w-full bg-primary-container text-on-primary px-4 py-3 rounded-md font-label text-label-lg shadow-sm">
+              <span data-design-text-token="label-lg">ส่งข้อมูลให้พี่เป้ติดต่อกลับ</span>
+            </button>
+            <p id="m-form-success" hidden class="p-2.5 rounded-md bg-surface-container text-primary font-body text-body-sm" data-design-text-token="body-sm">
+              ได้รับข้อมูลแล้ว! Dr.พี่เป้ จะติดต่อกลับภายใน 24 ชม. ครับ
+            </p>
+          </form>
+        </div>
+      </section>
+
+    </main>
+
+    <footer class="bg-surface-container-lowest border-t border-outline-variant/60 px-gutter-md py-6 text-center">
+      <p class="font-body text-body-sm text-on-surface-variant" data-design-text-token="body-sm">
+        © 2026 Dr.พี่เป้ Math Academy • Computer Engineering
+      </p>
+    </footer>
+
+  </div>
+
+  <script>
+    (function () {
+      const menuBtn = document.getElementById('mobile-menu-btn');
+      const menu = document.getElementById('mobile-menu');
+      if (menuBtn && menu) {
+        menuBtn.addEventListener('click', () => {
+          const isHidden = menu.hasAttribute('hidden');
+          if (isHidden) {
+            menu.removeAttribute('hidden');
+            menuBtn.setAttribute('aria-expanded', 'true');
+          } else {
+            menu.setAttribute('hidden', '');
+            menuBtn.setAttribute('aria-expanded', 'false');
+          }
+        });
+      }
+
+      const tabs = document.querySelectorAll('.m-course-tab');
+      const panels = document.querySelectorAll('.m-course-panel');
+      tabs.forEach((tab) => {
+        tab.addEventListener('click', () => {
+          tabs.forEach((t) => {
+            t.setAttribute('aria-selected', 'false');
+            t.setAttribute('tabindex', '-1');
+            t.classList.remove('bg-primary-container', 'text-on-primary', 'shadow-sm');
+            t.classList.add('text-on-surface-variant');
+          });
+          panels.forEach((p) => p.setAttribute('hidden', ''));
+
+          tab.setAttribute('aria-selected', 'true');
+          tab.setAttribute('tabindex', '0');
+          tab.classList.add('bg-primary-container', 'text-on-primary', 'shadow-sm');
+          tab.classList.remove('text-on-surface-variant');
+
+          const targetId = tab.getAttribute('aria-controls');
+          const targetPanel = document.getElementById(targetId);
+          if (targetPanel) targetPanel.removeAttribute('hidden');
+        });
+      });
+
+      const form = document.getElementById('m-contact-form');
+      const successMsg = document.getElementById('m-form-success');
+      if (form && successMsg) {
+        form.addEventListener('submit', (e) => {
+          e.preventDefault();
+          successMsg.removeAttribute('hidden');
+          form.reset();
+        });
+      }
+    })();
+  </script>
+
+
+</body></html>
